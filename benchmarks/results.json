@@ -1,0 +1,43 @@
+{
+  "exhaustive": {
+    "cases": 23952,
+    "oracle_feasible": 18079,
+    "oracle_infeasible": 5873,
+    "verdict_feasible": 18079,
+    "verdict_infeasible": 5873,
+    "verdict_unknown": 0,
+    "incorrect_definitive": 0,
+    "invalid_witness": 0,
+    "methods": {
+      "necessary_condition": 5840,
+      "constructive": 4855,
+      "heuristic": 13224,
+      "exact_search": 33
+    },
+    "single_class_cases": 400,
+    "seconds": 7.53
+  },
+  "random_larger": {
+    "cases": 250,
+    "oracle_feasible": 218,
+    "oracle_infeasible": 32,
+    "verdict_feasible": 218,
+    "verdict_infeasible": 32,
+    "verdict_unknown": 0,
+    "incorrect_definitive": 0,
+    "invalid_witness": 0,
+    "methods": {
+      "heuristic": 210,
+      "exact_search": 31,
+      "necessary_condition": 9
+    },
+    "single_class_cases": 0,
+    "seconds": 1.42
+  },
+  "greedy_baseline_auc_variant": {
+    "cases": 5988,
+    "greedy_valid": 4532,
+    "greedy_failed_but_feasible": 323,
+    "greedy_failed_and_impossible": 1133
+  }
+}
